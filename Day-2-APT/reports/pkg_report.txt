@@ -1,0 +1,11 @@
+PACKAGE MANAGEMENT REPORT
+Date: Saturday 19 December 2026 11:36:55 PM IST
+==============================
+Package: tree
+tree:
+  Installed: (none)
+  Candidate: 2.0.2-1
+  Version table:
+     2.0.2-1 500
+        500 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages
+------------------------------

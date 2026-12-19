@@ -1,0 +1,48 @@
+PACKAGE MANAGEMENT REPORT
+Date: Saturday 19 December 2026 11:42:36 PM IST
+==============================
+Package: tree
+tree:
+  Installed: (none)
+  Candidate: 2.0.2-1
+  Version table:
+     2.0.2-1 500
+        500 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages
+------------------------------
+Package: bash
+bash:
+  Installed: 5.1-6ubuntu1.1
+  Candidate: 5.1-6ubuntu1.1
+  Version table:
+ *** 5.1-6ubuntu1.1 500
+        500 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        100 /var/lib/dpkg/status
+     5.1-6ubuntu1 500
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Executable files:
+/bin/bash
+bash: /bin/bash
+/usr/bin/bashbug
+bash: /usr/bin/bashbug
+/usr/bin/clear_console
+bash: /usr/bin/clear_console
+/bin/rbash
+bash: /bin/rbash
+------------------------------
+Package: curl
+curl:
+  Installed: 7.81.0-1ubuntu1.30
+  Candidate: 7.81.0-1ubuntu1.32
+  Version table:
+     7.81.0-1ubuntu1.32 500
+        500 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+ *** 7.81.0-1ubuntu1.30 100
+        100 /var/lib/dpkg/status
+     7.81.0-1 500
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Executable files:
+/usr/bin/curl
+curl: /usr/bin/curl
+------------------------------
