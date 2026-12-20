@@ -1,0 +1,58 @@
+  UNIT                          LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service       loaded active running Accounts Service
+  acpid.service                 loaded active running ACPI event daemon
+  atd.service                   loaded active running Deferred execution scheduler
+  atop.service                  loaded active running Atop advanced performance monitor
+  atopacct.service              loaded active running Atop process accounting daemon
+  auditd.service                loaded active running Security Auditing Service
+  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+  cron.service                  loaded active running Regular background program processing daemon
+  cups-browsed.service          loaded active running Make remote CUPS printers available locally
+  cups.service                  loaded active running CUPS Scheduler
+  dbus.service                  loaded active running D-Bus System Message Bus
+  firewalld.service             loaded active running firewalld - dynamic firewall daemon
+  fwupd.service                 loaded active running Firmware update daemon
+  haveged.service               loaded active running Entropy Daemon based on the HAVEGE algorithm
+  incron.service                loaded active running file system events scheduler
+  inspircd.service              loaded active running InspIRCd - Internet Relay Chat Daemon
+  irqbalance.service            loaded active running irqbalance daemon
+  kerneloops.service            loaded active running Tool to automatically collect and submit kernel crash signatures
+  libvirtd.service              loaded active running Virtualization daemon
+  lldpd.service                 loaded active running LLDP daemon
+  lxc-monitord.service          loaded active running LXC Container Monitoring Daemon
+  lxcfs.service                 loaded active running FUSE filesystem for LXC
+  ModemManager.service          loaded active running Modem Manager
+  networkd-dispatcher.service   loaded active running Dispatcher daemon for systemd-networkd
+  NetworkManager.service        loaded active running Network Manager
+  nfs-blkmap.service            loaded active running pNFS block layout mapping daemon
+  polkit.service                loaded active running Authorization Manager
+  postfix@-.service             loaded active running Postfix Mail Transport Agent (instance -)
+  power-profiles-daemon.service loaded active running Power Profiles daemon
+  preload.service               loaded active running LSB: Adaptive readahead daemon
+  rsyslog.service               loaded active running System Logging Service
+  rtkit-daemon.service          loaded active running RealtimeKit Scheduling Policy Service
+  rustdesk.service              loaded active running RustDesk
+  sddm.service                  loaded active running Simple Desktop Display Manager
+  slapd.service                 loaded active running LSB: OpenLDAP standalone server (Lightweight Directory Access Protocol)
+  snmpd.service                 loaded active running Simple Network Management Protocol (SNMP) Daemon.
+  systemd-journald.service      loaded active running Journal Service
+  systemd-logind.service        loaded active running User Login Management
+  systemd-machined.service      loaded active running Virtual Machine and Container Registration Service
+  systemd-resolved.service      loaded active running Network Name Resolution
+  systemd-timesyncd.service     loaded active running Network Time Synchronization
+  systemd-udevd.service         loaded active running Rule-based Manager for Device Events and Files
+  udisks2.service               loaded active running Disk Manager
+  uml-utilities.service         loaded active running LSB: start and stop UML networking services
+  unattended-upgrades.service   loaded active running Unattended Upgrades Shutdown
+  upower.service                loaded active running Daemon for power management
+  user@1000.service             loaded active running User Manager for UID 1000
+  watchdog.service              loaded active running watchdog daemon
+  wpa_supplicant.service        loaded active running WPA supplicant
+  xinetd.service                loaded active running LSB: Starts or stops the xinetd daemon.
+  xrdp-sesman.service           loaded active running xrdp session manager
+  xrdp.service                  loaded active running xrdp daemon
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+52 loaded units listed.
